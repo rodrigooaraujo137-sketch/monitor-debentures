@@ -207,3 +207,13 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 22px
   footer { flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+
+/* Mapa das emissões: tabela compacta para caber inteira na largura (sem rolagem lateral). */
+.bond-table { font-size: 13px; }
+.bond-table th { padding: 10px 7px; font-size: 11px; letter-spacing: .03em; white-space: normal; line-height: 1.25; vertical-align: bottom; }
+.bond-table td { padding: 11px 7px; }
+.bond-table th:first-child, .bond-table td:first-child { padding-left: 18px; }
+.bond-table th:last-child, .bond-table td:last-child { padding-right: 18px; }
+.bond-table .ticker-cell { gap: 7px; }
+@media (min-width: 1100px) { .table-panel .table-scroll { overflow-x: visible; } }
+.metric strong { white-space: nowrap; font-size: clamp(24px, 2.3vw, 41px); }
